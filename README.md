@@ -5,7 +5,6 @@ A starter Python script for exploring US bikeshare data with `pandas`.
 ## Files
 
 - `bikeshare_starter.py` — starter CLI script
-- `new_york_city.csv` — sample dataset
 
 ## Requirements
 
@@ -22,3 +21,6 @@ pip install pandas numpy
 ```bash
 python bikeshare_starter.py
 ```
+
+## Source
+Forked from https://github.com/udacity/pdsnd_github

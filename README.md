@@ -23,4 +23,4 @@ python bikeshare_starter.py
 ```
 
 ## Source
-Forked from https://github.com/udacity/pdsnd_github
+Forked from [pdsnd_github](https://github.com/udacity/pdsnd_github)

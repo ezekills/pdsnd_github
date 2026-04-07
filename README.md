@@ -1,17 +1,24 @@
->**Note**: Please **fork** the current Udacity repository so that you will have a **remote** repository in **your** Github account. Clone the remote repository to your local machine. Later, as a part of the project "Post your Work on Github", you will push your proposed changes to the remote repository in your Github account.
+# Bikeshare Starter
 
-### Date created
-Include the date you created this project and README file.
+A starter Python script for exploring US bikeshare data with `pandas`.
 
-### Project Title
-Replace the Project Title
+## Files
 
-### Description
-Describe what your project is about and what it does
+- `bikeshare_starter.py` — starter CLI script
+- `new_york_city.csv` — sample dataset
 
-### Files used
-Include the files used
+## Requirements
 
-### Credits
-It's important to give proper credit. Add links to any repo that inspired you or blogposts you consulted.
+- Python 3
+- `pandas`
+- `numpy`
 
+```bash
+pip install pandas numpy
+```
+
+## Run
+
+```bash
+python bikeshare_starter.py
+```
